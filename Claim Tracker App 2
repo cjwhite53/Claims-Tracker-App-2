@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Initial Claims Tracker App"
+git branch -M main
+git remote add origin https://github.com/YOURNAME/claims-tracker.git
+git push -u origin main
